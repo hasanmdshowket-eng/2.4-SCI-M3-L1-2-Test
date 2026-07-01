@@ -1,0 +1,1676 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cambridge-Style Academic Evaluation: Human Circulation Systems</title>
+    <!-- Tailwind CSS for modern responsive layout wrappers -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome for classic crisp icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap');
+        
+        body {
+            font-family: 'Times New Roman', Times, Baskerville, Georgia, serif;
+            background-color: #fcfbf7; /* Academic warm ivory paper tone */
+            color: #1a1a1a;
+        }
+        
+        .academic-header {
+            font-family: 'Cinzel', serif;
+            letter-spacing: 0.05em;
+        }
+        
+        .classic-serif {
+            font-family: 'Playfair Display', Georgia, serif;
+        }
+
+        /* Standardized styles to replicate official exam papers */
+        .exam-container {
+            border: 2px solid #2d1e1e;
+            box-shadow: 0 10px 25px rgba(45, 30, 30, 0.08);
+        }
+
+        .crimson-accent {
+            background-color: #800020; /* Burgundy Oxblood tone */
+        }
+        
+        .text-crimson {
+            color: #800020;
+        }
+
+        .border-crimson {
+            border-color: #800020;
+        }
+
+        /* Custom scrollbar to match antique textbook design */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1ebd9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #a38a73;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #800020;
+        }
+
+        /* Styled inputs to mimic old-school paper tests */
+        input[type="radio"] {
+            accent-color: #800020;
+        }
+    </style>
+</head>
+<body class="p-3 md:p-6">
+
+    <div class="max-w-7xl mx-auto bg-white exam-container rounded-sm overflow-hidden min-h-screen flex flex-col justify-between">
+        
+        <!-- HEADER PANEL: Simulating Cambridge Board Exam Paper Headers -->
+        <header class="border-b-4 border-double border-gray-800 p-6 bg-[#faf8f2]">
+            <div class="flex flex-col md:flex-row justify-between items-center mb-4">
+                <div class="text-center md:text-left">
+                    <span class="text-xs uppercase font-bold tracking-widest text-crimson">International Science Assessment Consortium (ISAC)</span>
+                    <h1 class="text-2xl md:text-3xl font-bold academic-header text-gray-900 mt-1">HUMAN BLOOD CIRCULATORY SYSTEM</h1>
+                    <p class="text-sm italic text-gray-600 font-serif">Level 2 | Module 3 Advanced Hemodynamics - PET-FCE Standardized Reading & Interpretation (Referencing Circulatory_Atlas.pdf)</p>
+                </div>
+                <div class="mt-4 md:mt-0 text-center md:text-right border-2 border-gray-800 p-3 bg-white shadow-sm">
+                    <span class="text-xs uppercase font-bold tracking-wider block text-gray-500">TIME ALLOWED</span>
+                    <span class="text-xl font-bold font-mono tracking-tight block text-crimson" id="timerDisplay">40:00</span>
+                    <span class="text-[10px] text-gray-400 block mt-1">COGNITIVE RATIO: K-S-A / BLOOMS III-VI</span>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 pt-4 border-t border-dashed border-gray-300 text-xs font-serif text-gray-700">
+                <div><strong>Candidate Name:</strong> <input type="text" id="candidateName" placeholder="[Type Full Name]" class="bg-transparent border-b border-gray-400 focus:border-red-900 focus:outline-none w-48 font-bold px-1 text-crimson"></div>
+                <div><strong>Center Number:</strong> <span class="font-mono font-bold">KH-4920-FCE</span></div>
+                <div><strong>Session Status:</strong> <span id="sessionStatus" class="font-bold text-green-700"><i class="fa-solid fa-circle-play mr-1"></i>Active Exam Mode</span></div>
+            </div>
+        </header>
+
+        <!-- MAIN LAYOUT: Split Screen (Reference Panel on left, Questions Panel on right) -->
+        <main class="grid grid-cols-1 lg:grid-cols-12 gap-0 flex-grow">
+            
+            <section class="col-span-12 lg:col-span-5 border-r border-gray-300 bg-[#f9f7f1] p-5 h-[calc(100vh-180px)] overflow-y-auto">
+                <div class="sticky top-0 bg-[#f9f7f1] pb-3 border-b border-gray-300 z-10 flex justify-between items-center">
+                    <h2 class="academic-header text-md font-bold text-gray-800"><i class="fa-solid fa-book-open mr-2 text-crimson"></i>Reference Material & Diagrams</h2>
+                    <span class="text-[10px] bg-red-100 text-crimson font-bold px-2 py-1 rounded">Vascular Mechanics Database</span>
+                </div>
+
+                <!-- FIG 1: Interactive Human Heart & Pathway Schematic -->
+                <div class="mt-5 border border-gray-300 p-3 bg-white rounded-sm shadow-sm">
+                    <h3 class="font-bold text-xs uppercase text-gray-800 border-b pb-1 mb-2">Figure 1: Cardiac Micro-Architecture & Path Flow</h3>
+                    
+                    <div class="flex justify-center my-3">
+                        <svg viewBox="0 0 320 280" class="w-full max-w-[280px] h-auto bg-gray-50 border border-gray-100 rounded">
+                            <!-- Background gradient for biological depths -->
+                            <rect width="320" height="280" fill="#fdfdfd" />
+                            
+                            <!-- Pulmonic Pathway Loop (Background) -->
+                            <path d="M 160,110 Q 90,40 160,20 Q 230,40 160,110" fill="none" stroke="#60a5fa" stroke-width="2" stroke-dasharray="5,5" />
+                            <text x="160" y="45" font-size="9" fill="#2563eb" text-anchor="middle" font-weight="bold">Pulmonary Loop (To Lungs)</text>
+                            
+                            <!-- Systemic Pathway Loop (Background) -->
+                            <path d="M 160,170 Q 50,230 160,265 Q 270,230 160,170" fill="none" stroke="#f87171" stroke-width="2" stroke-dasharray="5,5" />
+                            <text x="160" y="240" font-size="9" fill="#dc2626" text-anchor="middle" font-weight="bold">Systemic Loop (To Organs)</text>
+
+                            <!-- Left/Right heart structures -->
+                            <g transform="translate(40, -10)">
+                                <!-- Heart base silhouette -->
+                                <path d="M120 180 C100 130, 40 130, 40 90 C40 50, 80 40, 120 80 C160 40, 200 50, 200 90 C200 130, 140 130, 120 180 Z" fill="#fca5a5" stroke="#b91c1c" stroke-width="2" opacity="0.8"/>
+                                
+                                <!-- Atria boundaries -->
+                                <line x1="80" y1="80" x2="160" y2="80" stroke="#b91c1c" stroke-width="1.5" stroke-dasharray="2,2" />
+                                <text x="75" y="70" font-size="10" font-weight="bold" fill="#7f1d1d">RA</text>
+                                <text x="155" y="70" font-size="10" font-weight="bold" fill="#7f1d1d">LA</text>
+                                
+                                <!-- Ventricles boundaries -->
+                                <line x1="120" y1="80" x2="120" y2="175" stroke="#b91c1c" stroke-width="2" />
+                                <text x="80" y="130" font-size="10" font-weight="bold" fill="#7f1d1d">RV</text>
+                                <text x="145" y="130" font-size="10" font-weight="bold" fill="#7f1d1d">LV</text>
+                                
+                                <!-- Valves indicator lines -->
+                                <circle cx="95" cy="85" r="4" fill="none" stroke="#7f1d1d" stroke-width="1.5"/>
+                                <text x="95" y="96" font-size="7" text-anchor="middle">Tricuspid</text>
+                                <circle cx="145" cy="85" r="4" fill="none" stroke="#7f1d1d" stroke-width="1.5"/>
+                                <text x="145" y="96" font-size="7" text-anchor="middle">Mitral</text>
+                            </g>
+                        </svg>
+                    </div>
+                    <p class="text-[11px] text-gray-600 leading-relaxed font-serif italic text-center">
+                        Schematic illustrating sequential pumping flow. Path 1: Deoxygenated blood returns from body cells to Right Atrium (RA) -> Right Ventricle (RV) -> Lungs. Path 2: Re-oxygenated blood enters Left Atrium (LA) -> Left Ventricle (LV) -> systemic arterial grid.
+                    </p>
+                </div>
+
+                <!-- FIG 2: Structural and Functional Comparison Table -->
+                <div class="mt-5 border border-gray-300 p-3 bg-white rounded-sm shadow-sm">
+                    <h3 class="font-bold text-xs uppercase text-gray-800 border-b pb-1 mb-2">Table 1: Structural Parameters of the Vascular Network</h3>
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left text-xs border-collapse">
+                            <thead>
+                                <tr class="bg-gray-100 text-gray-700 border-b border-gray-300">
+                                    <th class="p-1 font-bold">Vessel Type</th>
+                                    <th class="p-1 font-bold">Lumen Diameter</th>
+                                    <th class="p-1 font-bold">Wall Elasticity & Thickness</th>
+                                    <th class="p-1 font-bold">Valves</th>
+                                    <th class="p-1 font-bold">Biological Pressure</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="border-b border-gray-200 hover:bg-red-50">
+                                    <td class="p-1 font-bold text-crimson">Artery</td>
+                                    <td class="p-1">Narrow, round</td>
+                                    <td class="p-1">Thick, high elastin matrix</td>
+                                    <td class="p-1">Absent</td>
+                                    <td class="p-1">High (80–120 mmHg)</td>
+                                </tr>
+                                <tr class="border-b border-gray-200 hover:bg-red-50">
+                                    <td class="p-1 font-bold text-blue-700">Vein</td>
+                                    <td class="p-1">Wide, irregular</td>
+                                    <td class="p-1">Thin, low elasticity</td>
+                                    <td class="p-1">Present (one-way)</td>
+                                    <td class="p-1">Very Low (&lt; 10 mmHg)</td>
+                                </tr>
+                                <tr class="hover:bg-red-50">
+                                    <td class="p-1 font-bold text-green-700">Capillary</td>
+                                    <td class="p-1">Microscopic (single cell)</td>
+                                    <td class="p-1">Single endothelial layer</td>
+                                    <td class="p-1">Absent</td>
+                                    <td class="p-1">Moderate-Low (15–35 mmHg)</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- FIG 3: Interactive Dynamic Blood Compatibility Grid -->
+                <div class="mt-5 border border-gray-300 p-3 bg-white rounded-sm shadow-sm">
+                    <h3 class="font-bold text-xs uppercase text-gray-800 border-b pb-1 mb-2">Figure 2: Blood Compatibility Matrix Simulator</h3>
+                    <p class="text-[11px] text-gray-600 mb-2">Click Donor and Recipient types below to simulate immunological testing (Agglutination vs Safe Infusion).</p>
+                    
+                    <div class="grid grid-cols-2 gap-3 bg-gray-50 p-3 rounded border border-gray-200 mb-2">
+                        <div>
+                            <label class="block text-[10px] font-bold text-gray-600 uppercase">Donating blood type:</label>
+                            <select id="donorSelect" class="w-full text-xs font-serif p-1 border border-gray-300 bg-white" onchange="runCompatibilityCheck()">
+                                <option value="O-">O Negative (O-)</option>
+                                <option value="O+">O Positive (O+)</option>
+                                <option value="A-">A Negative (A-)</option>
+                                <option value="A+" selected>A Positive (A+)</option>
+                                <option value="B-">B Negative (B-)</option>
+                                <option value="B+">B Positive (B+)</option>
+                                <option value="AB-">AB Negative (AB-)</option>
+                                <option value="AB+">AB Positive (AB+)</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-[10px] font-bold text-gray-600 uppercase">Receiving blood type:</label>
+                            <select id="recipientSelect" class="w-full text-xs font-serif p-1 border border-gray-300 bg-white" onchange="runCompatibilityCheck()">
+                                <option value="O-">O Negative (O-)</option>
+                                <option value="O+">O Positive (O+)</option>
+                                <option value="A-">A Negative (A-)</option>
+                                <option value="A+">A Positive (A+)</option>
+                                <option value="B-">B Negative (B-)</option>
+                                <option value="B+">B Positive (B+)</option>
+                                <option value="AB-">AB Negative (AB-)</option>
+                                <option value="AB+" selected>AB Positive (AB+)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div id="compatibilityResult" class="p-2 text-center rounded text-xs font-bold border flex items-center justify-center gap-2">
+                        <!-- Dynamic verification output populated via JS -->
+                    </div>
+                </div>
+
+                <!-- FIG 4: Hemodynamic Pressure Drop Curve Chart (SVG) -->
+                <div class="mt-5 border border-gray-300 p-3 bg-white rounded-sm shadow-sm">
+                    <h3 class="font-bold text-xs uppercase text-gray-800 border-b pb-1 mb-2">Figure 3: Systemic Hemodynamic Profile Curve</h3>
+                    
+                    <div class="flex justify-center my-2">
+                        <svg viewBox="0 0 340 160" class="w-full h-auto bg-gray-50 border border-gray-200 rounded">
+                            <!-- X Axis -->
+                            <line x1="40" y1="130" x2="320" y2="130" stroke="#4b5563" stroke-width="1.5" />
+                            <!-- Y Axis -->
+                            <line x1="40" y1="20" x2="40" y2="130" stroke="#4b5563" stroke-width="1.5" />
+                            
+                            <!-- Pressure values -->
+                            <text x="35" y="25" font-size="8" text-anchor="end" fill="#374151">120 mmHg (Systolic)</text>
+                            <text x="35" y="55" font-size="8" text-anchor="end" fill="#374151">80 (Diastolic)</text>
+                            <text x="35" y="90" font-size="8" text-anchor="end" fill="#374151">40</text>
+                            <text x="35" y="125" font-size="8" text-anchor="end" fill="#374151">0</text>
+                            
+                            <!-- Sector demarcations on X Axis -->
+                            <text x="70" y="142" font-size="7" text-anchor="middle" fill="#4b5563">Arteries</text>
+                            <text x="130" y="142" font-size="7" text-anchor="middle" fill="#4b5563">Arterioles</text>
+                            <text x="190" y="142" font-size="7" text-anchor="middle" fill="#4b5563">Capillaries</text>
+                            <text x="250" y="142" font-size="7" text-anchor="middle" fill="#4b5563">Venules</text>
+                            <text x="295" y="142" font-size="7" text-anchor="middle" fill="#4b5563">Veins</text>
+                            
+                            <!-- Pulsing pressure graph lines -->
+                            <!-- Arterial oscillations -->
+                            <path d="M 40,25 L 50,55 L 60,25 L 70,55 L 80,25 L 90,55 L 100,35 L 110,60" fill="none" stroke="#dc2626" stroke-width="1.5" />
+                            <!-- Pressure dampening drop across arterioles and capillaries -->
+                            <path d="M 110,60 Q 140,85 190,110 T 250,123 T 310,128" fill="none" stroke="#2563eb" stroke-width="2" />
+                            
+                            <circle cx="110" cy="60" r="3" fill="#dc2626" />
+                            <text x="115" y="55" font-size="7" font-weight="bold" fill="#dc2626">Dampening point</text>
+                        </svg>
+                    </div>
+                    <p class="text-[11px] text-gray-600 leading-relaxed font-serif italic text-center">
+                        Mean Arterial Pressure (MAP) profile drops steeply as fluid branches from robust elastic arteries through narrow systemic arterioles, reducing velocity to permit capillary diffusion without rupturing thin capillary walls.
+                    </p>
+                </div>
+            </section>
+
+            <section class="col-span-12 lg:col-span-7 p-6 bg-white overflow-y-auto h-[calc(100vh-180px)] flex flex-col justify-between" id="questionsSection">
+                
+                <!-- PROGRESS BAR -->
+                <div class="mb-4 bg-gray-100 border border-gray-200 p-3 rounded-sm flex justify-between items-center text-xs">
+                    <div>
+                        <span class="font-bold text-gray-700">Exam Progress:</span>
+                        <span id="answeredCount" class="font-mono text-crimson font-bold ml-1">0</span> / 45 questions
+                    </div>
+                    <div class="w-1/2 bg-gray-200 h-2 rounded-full overflow-hidden">
+                        <div id="progressBar" class="bg-red-800 h-full w-0 transition-all duration-300"></div>
+                    </div>
+                    <button onclick="toggleViewMode()" class="bg-gray-800 hover:bg-gray-700 text-white font-serif px-2 py-1 text-[11px] rounded transition">
+                        <i class="fa-solid fa-list mr-1"></i> <span id="viewModeText">Show All Questions</span>
+                    </button>
+                </div>
+
+                <!-- CARD HOLDER -->
+                <div id="questionsContainer" class="space-y-6">
+                    <!-- Javascript populates questions dynamically here -->
+                </div>
+
+                <!-- NAVIGATION BUTTONS FOR EXAM MODE -->
+                <div class="mt-8 pt-4 border-t border-gray-300 flex justify-between items-center bg-gray-50 p-4 rounded border">
+                    <button id="prevBtn" onclick="navigateQuestion(-1)" class="bg-gray-300 hover:bg-gray-400 text-gray-800 px-4 py-2 text-sm font-serif font-bold rounded flex items-center gap-2">
+                        <i class="fa-solid fa-chevron-left"></i> Previous Question
+                    </button>
+                    <div class="text-xs font-serif font-semibold text-gray-500 text-center" id="pageIndicator">
+                        Question 1 of 45
+                    </div>
+                    <button id="nextBtn" onclick="navigateQuestion(1)" class="bg-crimson-accent hover:bg-red-900 text-white px-4 py-2 text-sm font-serif font-bold rounded flex items-center gap-2">
+                        Next Question <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+                </div>
+            </section>
+        </main>
+
+        <!-- FOOTER BAR: Submit Buttons and Admin Notice -->
+        <footer class="bg-gray-900 text-gray-300 p-4 border-t-4 border-double border-gray-700 flex flex-col md:flex-row justify-between items-center text-xs gap-4">
+            <div class="text-center md:text-left">
+                <p class="font-bold text-gray-100 font-serif">DEVELOPED BY NEOSCIENCE ACADEMIC GROUP &copy; 2026</p>
+                <p class="text-gray-400">Strictly managed under official FCE cognitive rules. Real-time anti-compromise scoring active.</p>
+            </div>
+            <div class="flex flex-wrap gap-2 justify-center">
+                <button onclick="showUnansweredWarning()" class="bg-yellow-600 hover:bg-yellow-700 text-white font-bold px-4 py-2 uppercase tracking-wide rounded font-serif">
+                    <i class="fa-solid fa-clipboard-question mr-1"></i> Check Unanswered
+                </button>
+                <button onclick="submitExam(false)" class="bg-red-700 hover:bg-red-800 text-white font-bold px-6 py-2 uppercase tracking-wider text-sm rounded font-serif shadow-lg transition-transform duration-100 active:scale-95">
+                    <i class="fa-solid fa-file-export mr-1"></i> Finalize Assessment Submission
+                </button>
+            </div>
+        </footer>
+    </div>
+
+    <!-- REPORT DASHBOARD MODAL -->
+    <div id="reportModal" class="fixed inset-0 bg-black/70 backdrop-blur-sm z-50 overflow-y-auto hidden flex items-center justify-center p-4">
+        <div class="bg-white rounded-sm border-4 border-double border-gray-900 shadow-2xl max-w-5xl w-full p-6 font-serif max-h-[90vh] overflow-y-auto">
+            <div class="border-b-2 border-gray-800 pb-4 mb-4 flex justify-between items-start">
+                <div>
+                    <span class="text-xs uppercase font-bold text-crimson tracking-wider">Automated Post-Assessment Engine</span>
+                    <h2 class="text-3xl font-bold font-serif italic text-gray-900">Grading & Diagnostic Report</h2>
+                </div>
+                <button onclick="closeReportModal()" class="text-gray-500 hover:text-red-800 text-2xl font-bold">&times;</button>
+            </div>
+
+            <!-- Dashboard score displays -->
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-4 mb-6">
+                <div class="bg-red-50 p-4 rounded text-center border border-red-200">
+                    <span class="text-xs font-bold text-gray-600 uppercase block">Global Score</span>
+                    <span class="text-4xl font-extrabold font-mono text-crimson" id="scoreValue">0 / 45</span>
+                    <span class="text-xs text-gray-500 block mt-1 font-sans" id="percentageValue">(0%)</span>
+                </div>
+                <div class="bg-blue-50 p-4 rounded text-center border border-blue-200">
+                    <span class="text-xs font-bold text-gray-600 uppercase block">Cognitive K-S-A Class</span>
+                    <span class="text-lg font-bold block mt-2 text-blue-900" id="ksaClass">Analyzing...</span>
+                </div>
+                <div class="bg-green-50 p-4 rounded text-center border border-green-200">
+                    <span class="text-xs font-bold text-gray-600 uppercase block">Bloom's Mastery Rank</span>
+                    <span class="text-lg font-bold block mt-2 text-green-900" id="bloomsMastery">Analyzing...</span>
+                </div>
+                <div class="bg-purple-50 p-4 rounded text-center border border-purple-200">
+                    <span class="text-xs font-bold text-gray-600 uppercase block">Cambridge FCE Grade</span>
+                    <span class="text-xl font-black font-mono block mt-2 text-purple-900" id="fceGrade">F</span>
+                </div>
+            </div>
+
+            <!-- Dynamic Framework Mastery Progress Bars -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                <!-- KSA Framework Breakdown -->
+                <div class="border p-4 rounded bg-gray-50">
+                    <h3 class="font-bold text-sm uppercase text-gray-700 border-b pb-1 mb-3"><i class="fa-solid fa-graduation-cap mr-2"></i>K-S-A Competency Mapping</h3>
+                    <div class="space-y-3">
+                        <div>
+                            <div class="flex justify-between text-xs font-semibold mb-1">
+                                <span>Knowledge (Core Physiology)</span>
+                                <span id="kPercent">0%</span>
+                            </div>
+                            <div class="w-full bg-gray-200 h-2.5 rounded-full overflow-hidden">
+                                <div id="kBar" class="bg-red-700 h-full" style="width: 0%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-xs font-semibold mb-1">
+                                <span>Skills (Data Analysis & Scenarios)</span>
+                                <span id="sPercent">0%</span>
+                            </div>
+                            <div class="w-full bg-gray-200 h-2.5 rounded-full overflow-hidden">
+                                <div id="sBar" class="bg-blue-700 h-full" style="width: 0%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-xs font-semibold mb-1">
+                                <span>Attitude (Critical Judgment & Bioethics)</span>
+                                <span id="aPercent">0%</span>
+                            </div>
+                            <div class="w-full bg-gray-200 h-2.5 rounded-full overflow-hidden">
+                                <div id="aBar" class="bg-green-700 h-full" style="width: 0%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bloom's Taxonomy Mastery -->
+                <div class="border p-4 rounded bg-gray-50">
+                    <h3 class="font-bold text-sm uppercase text-gray-700 border-b pb-1 mb-3"><i class="fa-solid fa-brain mr-2"></i>Bloom's Cognitive Spectrum</h3>
+                    <div class="space-y-2">
+                        <!-- Remember/Understand -->
+                        <div>
+                            <div class="flex justify-between text-[11px] mb-1">
+                                <span class="font-bold">L1-2: Remembering/Understanding</span>
+                                <span id="b12Percent" class="font-mono">0%</span>
+                            </div>
+                            <div class="w-full bg-gray-200 h-2 rounded-full overflow-hidden">
+                                <div id="b12Bar" class="bg-yellow-500 h-full" style="width: 0%"></div>
+                            </div>
+                        </div>
+                        <!-- Apply/Analyze -->
+                        <div>
+                            <div class="flex justify-between text-[11px] mb-1">
+                                <span class="font-bold">L3-4: Applying/Analyzing</span>
+                                <span id="b34Percent" class="font-mono">0%</span>
+                            </div>
+                            <div class="w-full bg-gray-200 h-2 rounded-full overflow-hidden">
+                                <div id="b34Bar" class="bg-orange-500 h-full" style="width: 0%"></div>
+                            </div>
+                        </div>
+                        <!-- Evaluate/Create -->
+                        <div>
+                            <div class="flex justify-between text-[11px] mb-1">
+                                <span class="font-bold">L5-6: Evaluating/Synthesizing</span>
+                                <span id="b56Percent" class="font-mono">0%</span>
+                            </div>
+                            <div class="w-full bg-gray-200 h-2 rounded-full overflow-hidden">
+                                <div id="b56Bar" class="bg-red-600 h-full" style="width: 0%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Strengths, Weaknesses, and Areas for Improvement Analysis -->
+            <div class="border border-gray-300 p-5 rounded bg-[#fdfcf9] mb-6">
+                <h3 class="academic-header text-sm font-bold text-gray-800 mb-3 border-b pb-1"><i class="fa-solid fa-file-waveform mr-2"></i>Section-by-Section Diagnostic Narrative</h3>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-xs text-gray-700 leading-relaxed">
+                    <div class="bg-green-50/50 p-3 rounded border border-green-200">
+                        <h4 class="font-bold text-green-800 flex items-center gap-1 mb-2"><i class="fa-solid fa-circle-check"></i> Primary Strengths</h4>
+                        <ul class="list-disc list-inside space-y-2" id="reportStrengths">
+                            <!-- Populated dynamically -->
+                        </ul>
+                    </div>
+                    <div class="bg-red-50/50 p-3 rounded border border-red-200">
+                        <h4 class="font-bold text-red-800 flex items-center gap-1 mb-2"><i class="fa-solid fa-circle-xmark"></i> Core Weaknesses</h4>
+                        <ul class="list-disc list-inside space-y-2" id="reportWeaknesses">
+                            <!-- Populated dynamically -->
+                        </ul>
+                    </div>
+                    <div class="bg-blue-50/50 p-3 rounded border border-blue-200">
+                        <h4 class="font-bold text-blue-800 flex items-center gap-1 mb-2"><i class="fa-solid fa-compass"></i> Actionable Advancements</h4>
+                        <ul class="list-disc list-inside space-y-2" id="reportImprovements">
+                            <!-- Populated dynamically -->
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Action Panel: Download Word Document -->
+            <div class="border-t pt-4 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-xs text-gray-500">
+                    * Download generates a fully styled `.doc` compatible directly with Microsoft Word, LibreOffice, and Google Docs.
+                </p>
+                <div class="flex gap-2">
+                    <button onclick="downloadWordReport()" class="bg-blue-800 hover:bg-blue-900 text-white font-bold px-5 py-2.5 rounded text-sm flex items-center gap-2 transition active:scale-95">
+                        <i class="fa-solid fa-file-word text-md"></i> Export Grading Report to Word (.doc)
+                    </button>
+                    <button onclick="closeReportModal()" class="bg-gray-800 hover:bg-gray-900 text-white font-bold px-4 py-2 text-sm rounded transition">
+                        Close Dashboard
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CUSTOM SECURE SANDBOXED ALERT DIALOG -->
+    <div id="customAlertModal" class="fixed inset-0 bg-black/60 backdrop-blur-sm z-[100] hidden flex items-center justify-center p-4 animate-fade-in">
+        <div class="bg-[#faf8f2] rounded-sm border-2 border-gray-800 max-w-md w-full p-6 font-serif shadow-2xl">
+            <h3 id="customAlertTitle" class="text-lg font-bold text-crimson mb-2 border-b border-gray-300 pb-1 flex items-center gap-2">
+                <i class="fa-solid fa-circle-info"></i> Attention
+            </h3>
+            <p id="customAlertMessage" class="text-sm text-gray-700 leading-relaxed mb-6 whitespace-pre-line"></p>
+            <div class="flex justify-end">
+                <button onclick="closeCustomAlert()" class="bg-gray-800 hover:bg-gray-900 text-white font-bold px-5 py-2 text-xs uppercase tracking-wider rounded-sm transition">
+                    Acknowledge
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- CUSTOM SECURE SANDBOXED CONFIRMATION DIALOG -->
+    <div id="customConfirmModal" class="fixed inset-0 bg-black/60 backdrop-blur-sm z-[100] hidden flex items-center justify-center p-4 animate-fade-in">
+        <div class="bg-[#faf8f2] rounded-sm border-2 border-gray-800 max-w-md w-full p-6 font-serif shadow-2xl">
+            <h3 id="customConfirmTitle" class="text-lg font-bold text-gray-900 mb-2 border-b border-gray-300 pb-1 flex items-center gap-2">
+                <i class="fa-solid fa-triangle-exclamation text-yellow-600"></i> Action Required
+            </h3>
+            <p id="customConfirmMessage" class="text-sm text-gray-700 leading-relaxed mb-6"></p>
+            <div class="flex justify-end gap-3">
+                <button onclick="closeCustomConfirm(false)" class="bg-gray-200 hover:bg-gray-300 text-gray-800 font-bold px-4 py-2 text-xs uppercase tracking-wider rounded-sm transition">
+                    Cancel Session Submission
+                </button>
+                <button id="customConfirmYesBtn" class="bg-red-800 hover:bg-red-950 text-white font-bold px-5 py-2 text-xs uppercase tracking-wider rounded-sm transition">
+                    Submit Exam Paper
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Questions Array definition containing complete 45 questions mapping KSA and Blooms Taxonomy
+        const questionsData = [
+            // PART 1: Cardiac Anatomy, Pathologies & Physiology (Q1 - Q12)
+            {
+                id: 1,
+                framework: { ksa: "Knowledge", bloom: "Remembering", section: "Part 1: Cardiac Mechanics" },
+                passage: "The human heart behaves as a coordinated dual pump. Pulmonary circulation routes deoxygenated blood away from the right ventricles directly into the pulmonary system to load fresh oxygen, whereas the left ventricle drives oxygenated plasma out into systemic circulation across high resistance arterioles.",
+                question: "Which cardiac chamber executes the primary high-pressure propulsion of oxygen-rich blood directly into the systemic circulation?",
+                options: [
+                    "Right Atrium (RA)",
+                    "Right Ventricle (RV)",
+                    "Left Atrium (LA)",
+                    "Left Ventricle (LV)"
+                ],
+                correct: 3,
+                rationale: "The Left Ventricle has highly muscularized walls designed to exert maximum systemic propulsion through the aorta into high-resistance vessels."
+            },
+            {
+                id: 2,
+                framework: { ksa: "Knowledge", bloom: "Understanding", section: "Part 1: Cardiac Mechanics" },
+                passage: "Heart valves act as passive mechanical gates, preventing backward flow (regurgitation) as chambers alternate contractive (systolic) and relaxing (diastolic) states.",
+                question: "During ventricular systole, which valves must close completely to prevent blood from leaking back into the left and right atria?",
+                options: [
+                    "Tricuspid and Mitral valves",
+                    "Aortic and Pulmonary valves",
+                    "Aortic and Mitral valves",
+                    "Pulmonary and Tricuspid valves"
+                ],
+                correct: 0,
+                rationale: "The Tricuspid (right) and Mitral (left) valves prevent retrograde flow back into the atria during powerful ventricular muscle contractions."
+            },
+            {
+                id: 3,
+                framework: { ksa: "Skills", bloom: "Analyzing", section: "Part 1: Cardiac Mechanics" },
+                passage: "A patient's medical report shows a backflow of blood into the lungs during ventricular contraction. The cardiac surgeon notes structural degradation of the valve containing exactly two flaps.",
+                question: "Which valve is failing, and where does backflow immediately pool?",
+                options: [
+                    "Tricuspid valve; pooling in the right atrium.",
+                    "Mitral (Bicuspid) valve; pooling in the left atrium.",
+                    "Aortic valve; pooling in the left ventricle.",
+                    "Pulmonary valve; pooling in the right ventricle."
+                ],
+                correct: 1,
+                rationale: "The bicuspid/mitral valve prevents backflow from the left ventricle to the left atrium. Malfunction leads to backward pooling into the pulmonary veins and lungs."
+            },
+            {
+                id: 4,
+                framework: { ksa: "Skills", bloom: "Applying", section: "Part 1: Cardiac Mechanics" },
+                passage: "Coronary artery disease occurs when cholesterol-rich plaques accumulate along the inner arterial walls. This blocks vital oxygen and glucose flow to cardiac muscle cells, potentially resulting in localized muscle death.",
+                question: "In clinical diagnostics, localized tissue death of cardiac muscle resulting directly from prolonged lack of arterial oxygen supply is termed:",
+                options: [
+                    "Hypertension",
+                    "Myocardial Infarction",
+                    "Cerebrovascular Accident",
+                    "Aplastic Anemia"
+                ],
+                correct: 1,
+                rationale: "Myocardial Infarction (heart attack) occurs when a coronary artery occlusion halts perfusion, starving cardiac tissue of oxygen."
+            },
+            {
+                id: 5,
+                framework: { ksa: "Attitude", bloom: "Evaluating", section: "Part 1: Cardiac Mechanics" },
+                passage: "Hypertension (high blood pressure) requires the ventricles to generate significantly more pressure to open the semilunar valves, creating persistent mechanical stress on the heart.",
+                question: "Predict the long-term anatomical adaptation of the heart in a patient with untreated chronic high blood pressure.",
+                options: [
+                    "Thinning of the right atrial walls to accommodate excess venous return.",
+                    "Hypertrophy (thickening) of the left ventricular muscle walls.",
+                    "Atrophy (shriveling) of the bicuspid valve flaps.",
+                    "Complete disappearance of the interventricular septum."
+                ],
+                correct: 1,
+                rationale: "To overcome high vascular resistance, the left ventricle must exert more force, leading to muscular hypertrophy (wall thickening), which eventually compromises overall pumping space."
+            },
+            {
+                id: 6,
+                framework: { ksa: "Knowledge", bloom: "Remembering", section: "Part 1: Cardiac Mechanics" },
+                passage: "Blood is a highly specialized liquid tissue representing approximately 7-8% of total body weight.",
+                question: "Which component constitutes the largest percentage of total blood volume in a healthy individual?",
+                options: [
+                    "Erythrocytes (Red Blood Cells)",
+                    "Leukocytes (White Blood Cells)",
+                    "Thrombocytes (Platelets)",
+                    "Plasma"
+                ],
+                correct: 3,
+                rationale: "Plasma represents approximately 55% of total blood volume, while cellular elements represent around 45% (mostly RBCs)."
+            },
+            {
+                id: 7,
+                framework: { ksa: "Knowledge", bloom: "Understanding", section: "Part 1: Cardiac Mechanics" },
+                passage: "Plasma contains water, dissolved proteins, glucose, amino acids, vitamins, antibodies, clotting factors, and metabolic wastes.",
+                question: "What is the primary physiological role of the watery matrix of blood plasma?",
+                options: [
+                    "Binding directly with oxygen molecules for cellular transport.",
+                    "Swallowing pathogenic bacteria via active phagocytosis.",
+                    "Acting as a universal carrier medium for nutrients, hormones, and waste.",
+                    "Releasing fibrin molecules to plug physical tears in blood vessels."
+                ],
+                correct: 2,
+                rationale: "Plasma's watery medium serves as the vital fluid vehicle carrying water-soluble nutrients, regulatory signaling molecules, and waste products."
+            },
+            {
+                id: 8,
+                framework: { ksa: "Skills", bloom: "Analyzing", section: "Part 1: Cardiac Mechanics" },
+                passage: "An analysis of a blood sample shows a pale yellow, watery liquid that is missing certain key proteins, preventing coagulation even in the presence of calcium ions.",
+                question: "Which constituent of plasma is likely lacking or damaged in this sample?",
+                options: [
+                    "Hemoglobin proteins",
+                    "Fibrinogen clotting factors",
+                    "Lymphocyte memory cells",
+                    "Erythrocyte membranes"
+                ],
+                correct: 1,
+                rationale: "Fibrinogen is a plasma protein essential for the clotting cascade. Without it, the chemical process that forms structural clots cannot proceed."
+            },
+            {
+                id: 9,
+                framework: { ksa: "Skills", bloom: "Applying", section: "Part 1: Cardiac Mechanics" },
+                passage: "Blood plasma contains proteins and mineral ions that maintain systemic osmotic balance, preventing cells from swelling or shrinking.",
+                question: "A doctor infuses a highly concentrated, hypertonic salt solution into a patient's bloodstream. What will happen to the patient's red blood cells?",
+                options: [
+                    "Water leaves the cells, causing them to shrink and shrivel (crenate).",
+                    "Water enters the cells, causing them to swell and burst (hemolyze).",
+                    "The cells take in sodium and multiply rapidly.",
+                    "The cell membranes transform from round discs to irregular shapes with valves."
+                ],
+                correct: 0,
+                rationale: "Hypertonic environments force water out of cells toward the higher solute concentration in the plasma, leading to cellular shriveling (crenation)."
+            },
+            {
+                id: 10,
+                framework: { ksa: "Attitude", bloom: "Evaluating", section: "Part 1: Cardiac Mechanics" },
+                passage: "The heart's electrical system begins at the Sinoatrial (SA) node, traveling down through the ventricles to synchronize systemic contractions.",
+                question: "In the context of 21st-century bioengineering, what is the primary ethical responsibility when designing artificial cardiac pacemakers?",
+                options: [
+                    "Ensuring the battery lasts forever without testing on animal models.",
+                    "Balancing bio-compatible construction with high-fidelity sensory feedback to adjust heart rate during physical exertion.",
+                    "Prioritizing low manufacturing costs over device safety parameters.",
+                    "Designing the pacemaker to completely replace all brainstem neurological control of the heart."
+                ],
+                correct: 1,
+                rationale: "Pacemakers must dynamically adjust output based on activity while remaining bio-compatible to prevent immune rejection or device failure."
+            },
+            {
+                id: 11,
+                framework: { ksa: "Knowledge", bloom: "Remembering", section: "Part 1: Cardiac Mechanics" },
+                passage: "Red blood cells (Erythrocytes) have a highly specialized biconcave shape resembling tiny doughnuts without holes.",
+                question: "What is the primary functional advantage of the biconcave morphology of erythrocytes?",
+                options: [
+                    "It allows the cell to carry multiple nuclei.",
+                    "It maximizes surface area-to-volume ratio for rapid gas diffusion.",
+                    "It enables the cell to actively swim against blood flow.",
+                    "It facilitates the production of antibodies on the cell surface."
+                ],
+                correct: 1,
+                rationale: "The biconcave disc shape maximizes surface area relative to volume, ensuring rapid binding and release of oxygen and carbon dioxide across the membrane."
+            },
+            {
+                id: 12,
+                framework: { ksa: "Knowledge", bloom: "Understanding", section: "Part 1: Cardiac Mechanics" },
+                passage: "Mature mammalian red blood cells lack nuclei and mitochondria. This ensures they do not consume the oxygen they transport to systemic cells.",
+                question: "Since mature erythrocytes lack mitochondria, how do they generate the metabolic energy (ATP) needed to maintain cell membrane integrity?",
+                options: [
+                    "Through aerobic respiration using oxygen stored in hemoglobin.",
+                    "Via anaerobic glycolysis (fermentation) in the cytoplasm.",
+                    "By absorbing ATP directly from surrounding blood plasma.",
+                    "Through photosynthesis using pigments on their outer surface."
+                ],
+                correct: 1,
+                rationale: "Lacking mitochondria, RBCs utilize anaerobic pathways (glycolysis) to produce ATP, preventing them from consuming the oxygen bound to their hemoglobin."
+            },
+
+            // PART 2: Blood Composition & Immunology (Q13 - Q24)
+            {
+                id: 13,
+                framework: { ksa: "Knowledge", bloom: "Remembering", section: "Part 2: Blood Composition" },
+                passage: "Hemoglobin is an iron-rich protein structure inside red blood cells that forms a loose, reversible bond with oxygen molecules.",
+                question: "What structural element is directly responsible for binding oxygen molecules within each subunit of a hemoglobin protein?",
+                options: [
+                    "An iron ion (Fe2+) situated inside a heme group",
+                    "A molecule of dissolved carbon dioxide",
+                    "A glucose molecule on the outer cell wall",
+                    "An active antibody binding site"
+                ],
+                correct: 0,
+                rationale: "Each of the four polypeptide chains in a hemoglobin molecule contains a heme group with an iron atom at its center, which binds one oxygen molecule."
+            },
+            {
+                id: 14,
+                framework: { ksa: "Knowledge", bloom: "Understanding", section: "Part 2: Blood Composition" },
+                passage: "Leukocytes (White Blood Cells) defend the body against pathogens. They are divided into granulocytes (like neutrophils) and agranulocytes (like lymphocytes and monocytes).",
+                question: "Which type of white blood cell acts as the primary 'front-line' responder, swallowing invading pathogens via phagocytosis?",
+                options: [
+                    "B-Lymphocytes",
+                    "T-Lymphocytes",
+                    "Neutrophils",
+                    "Monocytes"
+                ],
+                correct: 2,
+                rationale: "Neutrophils are the most abundant white blood cells (50-70%) and act as rapid front-line defenders that swallow bacteria and debris at infection sites."
+            },
+            {
+                id: 15,
+                framework: { ksa: "Skills", bloom: "Analyzing", section: "Part 2: Blood Composition" },
+                passage: "A patient's blood test reveals normal red blood cell counts but an exceptionally high concentration of B-Lymphocytes and highly specific antibodies.",
+                question: "What does this immunological profile suggest about the patient's current physiological state?",
+                options: [
+                    "The patient is experiencing severe chronic oxygen starvation.",
+                    "The body is actively combating a specific bacterial or viral infection.",
+                    "The vascular network has a major rupture, preventing clotting.",
+                    "The patient's blood has lost all immunological memory."
+                ],
+                correct: 1,
+                rationale: "B-lymphocytes produce specific antibodies to target foreign antigens. Elevated levels indicate an active adaptive immune response to an infection."
+            },
+            {
+                id: 16,
+                framework: { ksa: "Skills", bloom: "Applying", section: "Part 2: Blood Composition" },
+                passage: "Monocytes are the largest white blood cells. They migrate into tissues to become macrophages, which act as cellular 'clean-up crews.'",
+                question: "During tissue injury and subsequent healing, what is the primary role of macrophages?",
+                options: [
+                    "Releasing massive amounts of red blood cells to deliver oxygen.",
+                    "Digesting dead cellular debris and pathogens to support tissue repair.",
+                    "Blocking blood flow to prevent toxins from spreading.",
+                    "Generating electrical pulses to stimulate local muscle contraction."
+                ],
+                correct: 1,
+                rationale: "Macrophages phagocytose cellular debris, dead cells, and pathogens, clearing the area to allow tissue healing."
+            },
+            {
+                id: 17,
+                framework: { ksa: "Attitude", bloom: "Evaluating", section: "Part 2: Blood Composition" },
+                passage: "Severe leukemia causes the bone marrow to produce massive numbers of abnormal, immature white blood cells that cannot function properly.",
+                question: "Why does a massive increase in white blood cells in leukemia patients often make them highly vulnerable to infections?",
+                options: [
+                    "The excess white blood cells actively destroy healthy red blood cells.",
+                    "These immature white cells crowd out normal immune cells, leaving the body undefended.",
+                    "White blood cells begin to carry carbon dioxide instead of oxygen.",
+                    "The excess cells clog the coronary arteries, causing a myocardial infarction."
+                ],
+                correct: 1,
+                rationale: "Leukemic cells are non-functional and crowd out healthy white blood cells, red blood cells, and platelets, leaving the patient immunocompromised."
+            },
+            {
+                id: 18,
+                framework: { ksa: "Knowledge", bloom: "Remembering", section: "Part 2: Blood Composition" },
+                passage: "Platelets (Thrombocytes) are small, disk-shaped, anucleated cell fragments derived from megakaryocytes in the bone marrow.",
+                question: "What is the primary physiological function of platelets?",
+                options: [
+                    "Transporting dissolved waste products to the kidneys.",
+                    "Initializing the coagulation cascade to prevent blood loss.",
+                    "Engulfing parasitic worms via phagocytosis.",
+                    "Synthesizing hemoglobin to assist red blood cells."
+                ],
+                correct: 1,
+                rationale: "Platelets are key to hemostasis, forming physical plugs at injury sites and releasing chemical factors to initiate blood clotting."
+            },
+            {
+                id: 19,
+                framework: { ksa: "Knowledge", bloom: "Understanding", section: "Part 2: Blood Composition" },
+                passage: "The clotting cascade involves several steps: injury, platelet aggregation, fibrin release, and hemostasis.",
+                question: "Which insoluble protein forms the sticky, mesh-like network that traps blood cells and forms a stable clot?",
+                options: [
+                    "Hemoglobin",
+                    "Fibrin",
+                    "Albumin",
+                    "Globulin"
+                ],
+                correct: 1,
+                rationale: "Fibrinogen is converted to insoluble fibrin, which forms a mesh-like net that traps platelets and red blood cells to stabilize the clot."
+            },
+            {
+                id: 20,
+                framework: { ksa: "Skills", bloom: "Analyzing", section: "Part 2: Blood Composition" },
+                passage: "A genetic disorder prevents a patient from producing functional clotting factor proteins, causing them to bleed excessively even from minor cuts.",
+                question: "This inherited pathology, characterized by a failure of the blood clotting cascade, is called:",
+                options: [
+                    "Aplastic Anemia",
+                    "Sickle Cell Disease",
+                    "Hemophilia",
+                    "Leukopenia"
+                ],
+                correct: 2,
+                rationale: "Hemophilia is a genetic disorder caused by a lack of coagulation factors, preventing fibrin formation and leading to prolonged bleeding."
+            },
+            {
+                id: 21,
+                framework: { ksa: "Skills", bloom: "Applying", section: "Part 2: Blood Composition" },
+                passage: "A patient with deep vein thrombosis is prescribed a medication that inhibits platelet aggregation and fibrin mesh formation.",
+                question: "What is the primary risk associated with this anticoagulant therapy?",
+                options: [
+                    "A sudden surge in blood pressure.",
+                    "Increased susceptibility to bacterial infections.",
+                    "An increased risk of internal and external bleeding.",
+                    "Rapid loss of blood typing antigens."
+                ],
+                correct: 2,
+                rationale: "Anticoagulants reduce the blood's ability to clot, increasing the risk of uncontrolled bleeding from injury."
+            },
+            {
+                id: 22,
+                framework: { ksa: "Attitude", bloom: "Evaluating", section: "Part 2: Blood Composition" },
+                passage: "Anemia is characterized by a reduction in red blood cells or hemoglobin, which reduces oxygen delivery throughout the body.",
+                question: "Which dietary adjustment would be most effective in treating a patient diagnosed with nutritional iron-deficiency anemia?",
+                options: [
+                    "Increasing intake of simple sugars and carbohydrates for energy.",
+                    "Consuming iron-rich foods, such as dark leafy greens and lean red meats.",
+                    "Drinking more water to expand plasma volume.",
+                    "Eliminating all dietary proteins to reduce kidney workload."
+                ],
+                correct: 1,
+                rationale: "Iron is essential for synthesizing heme groups in hemoglobin. Nutritional iron deficiency is best managed by increasing dietary iron intake."
+            },
+            {
+                id: 23,
+                framework: { ksa: "Knowledge", bloom: "Remembering", section: "Part 2: Blood Composition" },
+                passage: "Cardiovascular health is deeply influenced by chronic stress, diet, and physical activity levels.",
+                question: "Which condition is characterized by a persistent elevation of systemic arterial blood pressure?",
+                options: [
+                    "Atherosclerosis",
+                    "Myocardial Infarction",
+                    "Hypertension",
+                    "Anemia"
+                ],
+                correct: 2,
+                rationale: "Hypertension is the clinical term for chronically elevated systemic arterial blood pressure (typically 140/90 mmHg or higher)."
+            },
+            {
+                id: 24,
+                framework: { ksa: "Knowledge", bloom: "Understanding", section: "Part 2: Blood Composition" },
+                passage: "A stroke occurs when critical blood flow to a region of the brain is interrupted, depriving brain cells of oxygen.",
+                question: "What is the primary cause of an ischemic stroke?",
+                options: [
+                    "A rupture of an artery causing blood to pool in brain tissue.",
+                    "An occlusion (blockage) in a cerebral artery, often due to a blood clot.",
+                    "An overproduction of cerebral spinal fluid.",
+                    "A sudden decrease in red blood cell production in the bone marrow."
+                ],
+                correct: 1,
+                rationale: "Ischemic strokes are caused by a blood clot or plaque blocking an artery that supplies the brain, starving local brain tissue of oxygen."
+            },
+
+            // PART 3: Vascular Network Mechanics (Q25 - Q35)
+            {
+                id: 25,
+                framework: { ksa: "Knowledge", bloom: "Remembering", section: "Part 3: Vascular Mechanics" },
+                passage: "The vascular network is divided into arteries, veins, and capillaries, each with distinct structural characteristics.",
+                question: "Which type of blood vessel possesses the thickest, most elastic walls to withstand massive systolic pressure surges?",
+                options: [
+                    "Venule",
+                    "Vein",
+                    "Artery",
+                    "Capillary"
+                ],
+                correct: 2,
+                rationale: "Arteries require thick walls with elastin fibers to expand and absorb high-pressure surges from ventricular contractions."
+            },
+            {
+                id: 26,
+                framework: { ksa: "Knowledge", bloom: "Understanding", section: "Part 3: Vascular Mechanics" },
+                passage: "As blood moves away from the heart, arterial pressure drops, reaching its lowest point in the venous network.",
+                question: "How do veins return blood to the heart against gravity despite having very low blood pressure?",
+                options: [
+                    "Through powerful rhythmic contractions of their thick elastic walls.",
+                    "By utilizing one-way valves and skeletal muscle contractions to push blood upward.",
+                    "Using active transport pumps located along their inner endothelial lining.",
+                    "By relying on the high-velocity flow of nearby capillaries."
+                ],
+                correct: 1,
+                rationale: "Veins rely on one-way valves to prevent backflow, assisted by skeletal muscle contractions that compress the veins and push blood toward the heart."
+            },
+            {
+                id: 27,
+                framework: { ksa: "Skills", bloom: "Analyzing", section: "Part 3: Vascular Mechanics" },
+                passage: "An examination of a blood vessel reveals a thin wall, a wide, irregular lumen, and internal flap-like structures.",
+                question: "Identify this blood vessel type and the function of its internal flap-like structures.",
+                options: [
+                    "Artery; to regulate systemic pressure oscillations.",
+                    "Vein; to prevent retrograde (backward) flow of blood.",
+                    "Capillary; to maximize the rate of oxygen diffusion.",
+                    "Arteriolar shunt; to divert blood flow away from non-essential organs."
+                ],
+                correct: 1,
+                rationale: "The description matches a vein. The flap-like structures are one-way valves that prevent blood from flowing backward under low pressure."
+            },
+            {
+                id: 28,
+                framework: { ksa: "Skills", bloom: "Applying", section: "Part 3: Vascular Mechanics" },
+                passage: "Capillaries are ultra-thin, hair-like tubes where oxygen, nutrients, and waste products are exchanged with surrounding tissues.",
+                question: "Which structural feature of capillaries is essential for efficient gas and nutrient exchange?",
+                options: [
+                    "A thick layer of smooth muscle that controls local flow.",
+                    "The presence of one-way valves to maintain direction.",
+                    "A single layer of endothelial cells that minimizes diffusion distance.",
+                    "A highly elastic membrane that can expand under high pressure."
+                ],
+                correct: 2,
+                rationale: "The single-layered endothelial wall minimizes diffusion distance, allowing rapid gas and nutrient exchange."
+            },
+            {
+                id: 29,
+                framework: { ksa: "Attitude", bloom: "Evaluating", section: "Part 3: Vascular Mechanics" },
+                passage: "Arterioles regulate blood distribution to organs based on metabolic demand by contracting or relaxing their smooth muscle walls.",
+                question: "During heavy exercise, how does the nervous system adjust blood vessel diameter to optimize athletic performance?",
+                options: [
+                    "By dilating vessels supplying the digestive tract and contracting those supplying skeletal muscles.",
+                    "By dilating vessels supplying active skeletal muscles and contracting those supplying non-essential organs like the kidneys.",
+                    "By contracting all systemic blood vessels to maximize arterial pressure.",
+                    "By dilating all systemic veins to maximize blood storage."
+                ],
+                correct: 1,
+                rationale: "Vasodilation in active muscles increases oxygen delivery, while vasoconstriction in non-essential organs diverts blood flow where it is needed most."
+            },
+            {
+                id: 30,
+                framework: { ksa: "Knowledge", bloom: "Remembering", section: "Part 3: Vascular Mechanics" },
+                passage: "Veins act as a flexible blood reservoir, holding 60-70% of the body's total blood volume at any given time.",
+                question: "Because veins hold the majority of total blood volume, they are referred to as:",
+                options: [
+                    "Resistance vessels",
+                    "Exchange vessels",
+                    "Capacitance vessels",
+                    "Shunt vessels"
+                ],
+                correct: 2,
+                rationale: "Veins are highly distensible and hold 60-70% of blood volume, earning them the physiological term 'capacitance vessels' (reservoirs)."
+            },
+            {
+                id: 31,
+                framework: { ksa: "Knowledge", bloom: "Understanding", section: "Part 3: Vascular Mechanics" },
+                passage: "Blood flow velocity is inversely related to the total cross-sectional area of the vascular network.",
+                question: "Why does blood flow slowest through the capillaries, even though they are the smallest individual vessels?",
+                options: [
+                    "Their high muscular wall tension actively resists flow.",
+                    "The massive total cross-sectional area of the capillary bed reduces overall velocity.",
+                    "Capillary valves open and close constantly, slowing blood down.",
+                    "They are situated too far from the electrical impulse of the SA node."
+                ],
+                correct: 1,
+                rationale: "The vast capillary network has a massive combined cross-sectional area, which slows blood velocity to allow sufficient time for nutrient exchange."
+            },
+            {
+                id: 32,
+                framework: { ksa: "Skills", bloom: "Analyzing", section: "Part 3: Vascular Mechanics" },
+                passage: "A clinician observes a patient with severe swelling (edema) in their lower limbs. Tests show that blood is pooling in the veins instead of returning to the heart.",
+                question: "Which component of the venous network is likely failing to function properly?",
+                options: [
+                    "The thick elastic fibers in the venous wall.",
+                    "The one-way venous valves, leading to backflow and blood pooling.",
+                    "The endothelial lining, preventing oxygen absorption.",
+                    "The capillary junctions, causing a complete lack of CO2 exchange."
+                ],
+                correct: 1,
+                rationale: "Failed venous valves allow blood to flow backward and pool under gravity, increasing venous pressure and forcing fluid into surrounding tissues (edema)."
+            },
+            {
+                id: 33,
+                framework: { ksa: "Skills", bloom: "Applying", section: "Part 3: Vascular Mechanics" },
+                passage: "According to Table 1, arteries have a narrow lumen and thick, highly elastic walls, whereas veins have a wide lumen and thin walls.",
+                question: "How does this structural difference directly support their respective physiological functions?",
+                options: [
+                    "The narrow arterial lumen slows blood flow, while the thin venous wall speeds it up.",
+                    "Thick arterial walls withstand high systolic pressures, while wide venous lumens reduce resistance to low-pressure return flow.",
+                    "The wide venous lumen allows veins to filter toxins, while thin arterial walls absorb oxygen.",
+                    "Arteries actively pump blood using skeletal muscles, while veins use elastic fibers."
+                ],
+                correct: 1,
+                rationale: "Thick, elastic arterial walls handle high systemic pressures, while thin, wide-lumen veins accommodate large volumes of low-pressure blood returning to the heart."
+            },
+            {
+                id: 34,
+                framework: { ksa: "Attitude", bloom: "Evaluating", section: "Part 3: Vascular Mechanics" },
+                passage: "Varicose veins develop when venous valves fail, causing blood to pool, stretch the vessel walls, and form twisted, painful bulges.",
+                question: "Which lifestyle adjustment would be most effective in preventing varicose veins in individuals who stand for long periods at work?",
+                options: [
+                    "Restricting fluid intake to reduce total blood volume.",
+                    "Using compression stockings and regularly flexing calf muscles to support venous return.",
+                    "Remaining completely still to avoid overworking the heart.",
+                    "Consuming a high-sodium diet to raise venous blood pressure."
+                ],
+                correct: 1,
+                rationale: "Compression stockings and calf muscle movement assist the skeletal muscle pump, supporting venous return and preventing blood from pooling in the lower limbs."
+            },
+            {
+                id: 35,
+                framework: { ksa: "Knowledge", bloom: "Remembering", section: "Part 3: Vascular Mechanics" },
+                passage: "Blood type classification is determined by the presence of specific inherited antigens (markers) on the surface of red blood cells.",
+                question: "Which blood typing system classifies individuals into types A, B, AB, or O?",
+                options: [
+                    "The Rh factor system",
+                    "The ABO blood group system",
+                    "The Human Leukocyte Antigen (HLA) system",
+                    "The Hemoglobin variant system"
+                ],
+                correct: 1,
+                rationale: "The ABO system classifies blood based on the presence or absence of A and B antigens on the red blood cell surface."
+            },
+
+            // PART 4: Blood Typing, Transfusion Dynamics & Immunology (Q36 - Q45)
+            {
+                id: 36,
+                framework: { ksa: "Knowledge", bloom: "Understanding", section: "Part 4: Immunology" },
+                passage: "The Rh system classifies individuals as Rh-positive (Rh+) or Rh-negative (Rh-) based on the presence of the Rh antigen.",
+                question: "What does it mean if a patient's blood type is labeled 'A positive' (A+)?",
+                options: [
+                    "They have the A antigen but lack the Rh antigen.",
+                    "They possess both the A antigen and the Rh antigen.",
+                    "They have anti-A antibodies and the Rh antigen.",
+                    "They lack both A and B antigens but have the Rh antigen."
+                ],
+                correct: 1,
+                rationale: "An A+ blood type indicates the presence of both the A antigen (ABO system) and the Rh antigen (Rh system) on the red blood cell membranes."
+            },
+            {
+                id: 37,
+                framework: { ksa: "Skills", bloom: "Analyzing", section: "Part 4: Immunology" },
+                passage: "An emergency trauma patient with type O- blood requires an immediate blood transfusion. The hospital blood bank has several blood types available.",
+                question: "Based on Figure 2, which blood type can this patient safely receive?",
+                options: [
+                    "Type O- only",
+                    "Type O- and Type O+",
+                    "Type AB+ only",
+                    "Any of the eight common blood types"
+                ],
+                correct: 0,
+                rationale: "Type O- individuals lack A, B, and Rh antigens, meaning their immune system has antibodies against all of them. They can only safely receive O- blood."
+            },
+            {
+                id: 38,
+                framework: { ksa: "Skills", bloom: "Applying", section: "Part 4: Immunology" },
+                passage: "Introducing incompatible blood triggers immune rejection, where antibodies bind to foreign antigens and cause red blood cells to clump together.",
+                question: "This immunological clumping of incompatible red blood cells is called:",
+                options: [
+                    "Coagulation",
+                    "Hemostasis",
+                    "Agglutination",
+                    "Phagocytosis"
+                ],
+                correct: 2,
+                rationale: "Agglutination is the clumping of cells that occurs when antibodies bind to their target antigens on foreign red blood cells."
+            },
+            {
+                id: 39,
+                framework: { ksa: "Attitude", bloom: "Evaluating", section: "Part 4: Immunology" },
+                passage: "Type O- individuals are known as 'universal donors' because their red blood cells lack A, B, and Rh antigens, making them safe for almost any recipient.",
+                question: "How should healthcare organizations manage scarce supplies of O- blood given its role as the universal donor type?",
+                options: [
+                    "Using O- blood for all routine transfusions regardless of the patient's actual blood type.",
+                    "Reserving O- blood for emergency situations when a patient's blood type is unknown.",
+                    "Selling O- blood at higher prices to generate revenue for research.",
+                    "Replacing all other blood types in the blood bank with O- blood."
+                ],
+                correct: 1,
+                rationale: "Because O- blood is universally compatible but rare, it must be reserved for life-threatening emergencies where there is no time to identify the patient's blood type."
+            },
+            {
+                id: 40,
+                framework: { ksa: "Knowledge", bloom: "Remembering", section: "Part 4: Immunology" },
+                passage: "Type AB+ individuals are 'universal recipients' because they lack antibodies against A, B, and Rh antigens.",
+                question: "Why can a person with type AB+ blood safely receive blood from any of the eight common donor types?",
+                options: [
+                    "Their blood contains no red blood cells.",
+                    "Their immune system does not produce antibodies against A, B, or Rh antigens.",
+                    "Their plasma lacks clotting factors.",
+                    "Their white blood cells actively destroy donor antibodies."
+                ],
+                correct: 1,
+                rationale: "AB+ individuals possess A, B, and Rh antigens on their cells, meaning their immune system does not form antibodies against them and will not attack donor blood."
+            },
+            {
+                id: 41,
+                framework: { ksa: "Knowledge", bloom: "Understanding", section: "Part 4: Immunology" },
+                passage: "During immune rejection, clumped red blood cells rupture, releasing large amounts of hemoglobin into the bloodstream.",
+                question: "Which organ is at the highest risk of damage or acute failure from filtering excess free hemoglobin after an incompatible blood transfusion?",
+                options: [
+                    "The lungs",
+                    "The kidneys",
+                    "The brain",
+                    "The stomach"
+                ],
+                correct: 1,
+                rationale: "Ruptured red blood cells release free hemoglobin that can clog and damage the delicate filtering structures of the kidneys, leading to acute kidney failure."
+            },
+            {
+                id: 42,
+                framework: { ksa: "Skills", bloom: "Analyzing", section: "Part 4: Immunology" },
+                passage: "A laboratory technician mixes a patient's blood sample with Anti-A serum and Anti-Rh serum. Clumping (agglutination) occurs in both mixtures. No clumping occurs when mixed with Anti-B serum.",
+                question: "What is the patient's correct blood type based on these laboratory findings?",
+                options: [
+                    "Type A-",
+                    "Type A+",
+                    "Type B+",
+                    "Type AB-"
+                ],
+                correct: 1,
+                rationale: "Agglutination with Anti-A and Anti-Rh confirms the presence of A and Rh antigens. No reaction with Anti-B confirms the absence of B antigens, identifying the blood type as A+."
+            },
+            {
+                id: 43,
+                framework: { ksa: "Skills", bloom: "Applying", section: "Part 4: Immunology" },
+                passage: "During pregnancy, an Rh-negative mother carrying an Rh-positive fetus may develop antibodies against the baby's Rh antigens if their blood mixes.",
+                question: "What clinical intervention prevents the mother's immune system from attacking the red blood cells of an Rh-positive fetus in future pregnancies?",
+                options: [
+                    "A complete blood transfusion for the mother before conception.",
+                    "Administering Rho(D) immune globulin (RhoGAM) injections to clear fetal Rh antigens before the mother's immune system responds.",
+                    "Prescribing broad-spectrum antibiotics to the mother.",
+                    "Surgically replacing the fetal placenta."
+                ],
+                correct: 1,
+                rationale: "RhoGAM injections provide antibodies that destroy fetal Rh positive cells in the mother's bloodstream before her immune system can recognize them and form memory cells."
+            },
+            {
+                id: 44,
+                framework: { ksa: "Attitude", bloom: "Evaluating", section: "Part 4: Immunology" },
+                passage: "Modern blood banks use advanced automated testing and barcode tracking systems to manage donations and prevent transfusion errors.",
+                question: "What is the most critical human-factors design requirement for engineering a digital blood tracking interface?",
+                options: [
+                    "Using complex medical terminology that only advanced researchers understand.",
+                    "Designing clear, prominent alerts and dual-verification steps to prevent mislabeling and mismatching errors.",
+                    "Minimizing database security controls to allow faster access to records.",
+                    "Prioritizing aesthetic design elements over clear legibility of patient blood types."
+                ],
+                correct: 1,
+                rationale: "The primary design goal is patient safety. Prominent alerts and dual-verification processes are essential to prevent catastrophic mismatching errors."
+            },
+            {
+                id: 45,
+                framework: { ksa: "Skills", bloom: "Analyzing", section: "Part 4: Immunology" },
+                passage: "The human circulatory system works closely with the respiratory system to maintain oxygen and carbon dioxide levels throughout the body.",
+                question: "Explain how these two systems collaborate to support active muscle tissue during intense exercise.",
+                options: [
+                    "The lungs pump blood to the muscles, while the heart regulates breathing rate.",
+                    "The respiratory system increases gas exchange at the alveoli, while the circulatory system accelerates blood flow to deliver oxygen and clear carbon dioxide.",
+                    "The circulatory system converts carbon dioxide into oxygen, reducing the workload on the lungs.",
+                    "The muscles absorb oxygen directly from the air, bypassing the lungs entirely."
+                ],
+                correct: 1,
+                rationale: "The respiratory system oxygenates blood and removes CO2 at the lungs, while the circulatory system delivers this oxygenated blood to tissues and returns metabolic waste."
+            }
+        ];
+
+        // State variables for application flow
+        let currentQuestionIndex = 0;
+        let selectedAnswers = {}; // Format: { questionId: selectedOptionIndex }
+        let isAllQuestionsView = false;
+        let timeRemaining = 40 * 60; // 40 minutes in seconds
+        let timerInterval = null;
+        let confirmCallback = null;
+
+        // Initialize App on window load
+        window.onload = function() {
+            runCompatibilityCheck();
+            initTimer();
+            renderQuestionSheet();
+            updateProgress();
+        };
+
+        // Safe Sandboxed Dialog Helpers
+        function showCustomAlert(title, message) {
+            document.getElementById("customAlertTitle").innerHTML = `<i class="fa-solid fa-circle-info"></i> ${title}`;
+            document.getElementById("customAlertMessage").textContent = message;
+            const modal = document.getElementById("customAlertModal");
+            modal.classList.remove("hidden");
+            modal.classList.add("flex");
+        }
+
+        function closeCustomAlert() {
+            const modal = document.getElementById("customAlertModal");
+            modal.classList.add("hidden");
+            modal.classList.remove("flex");
+        }
+
+        function showCustomConfirm(title, message, onConfirm) {
+            document.getElementById("customConfirmTitle").innerHTML = `<i class="fa-solid fa-triangle-exclamation text-yellow-600"></i> ${title}`;
+            document.getElementById("customConfirmMessage").textContent = message;
+            confirmCallback = onConfirm;
+            const modal = document.getElementById("customConfirmModal");
+            modal.classList.remove("hidden");
+            modal.classList.add("flex");
+        }
+
+        function closeCustomConfirm(proceed) {
+            const modal = document.getElementById("customConfirmModal");
+            modal.classList.add("hidden");
+            modal.classList.remove("flex");
+            if (proceed && confirmCallback) {
+                confirmCallback();
+            }
+            confirmCallback = null;
+        }
+
+        document.getElementById("customConfirmYesBtn").onclick = function() {
+            closeCustomConfirm(true);
+        };
+
+        // Initialize Timer
+        function initTimer() {
+            timerInterval = setInterval(() => {
+                const timerEl = document.getElementById("timerDisplay");
+                const statusEl = document.getElementById("sessionStatus");
+                if (timeRemaining <= 0) {
+                    clearInterval(timerInterval);
+                    timerEl.textContent = "00:00";
+                    statusEl.innerHTML = `<span class="text-red-600 font-bold"><i class="fa-solid fa-hourglass-end mr-1"></i>Time Expired</span>`;
+                    submitExam(true); // Auto submit on timeout
+                } else {
+                    timeRemaining--;
+                    let mins = Math.floor(timeRemaining / 60);
+                    let secs = timeRemaining % 60;
+                    timerEl.textContent = `${mins.toString().padStart(2, '0')}:${secs.toString().padStart(2, '0')}`;
+                    
+                    if (timeRemaining < 300) { // Under 5 minutes left
+                        timerEl.classList.add("animate-pulse", "text-red-600");
+                    }
+                }
+            }, 1000);
+        }
+
+        // Render Compatibility Matrix
+        function runCompatibilityCheck() {
+            const donor = document.getElementById("donorSelect").value;
+            const recipient = document.getElementById("recipientSelect").value;
+            const resultBox = document.getElementById("compatibilityResult");
+            
+            // Compatibility logic matching matrix
+            const map = {
+                "O-": ["O-", "O+", "A-", "A+", "B-", "B+", "AB-", "AB+"],
+                "O+": ["O+", "A+", "B+", "AB+"],
+                "A-": ["A-", "A+", "AB-", "AB+"],
+                "A+": ["A+", "AB+"],
+                "B-": ["B-", "B+", "AB-", "AB+"],
+                "B+": ["B+", "AB+"],
+                "AB-": ["AB-", "AB+"],
+                "AB+": ["AB+"]
+            };
+
+            const isCompatible = map[donor].includes(recipient);
+            if (isCompatible) {
+                resultBox.className = "p-2 text-center rounded text-xs font-bold border bg-green-50 border-green-300 text-green-800 flex items-center justify-center gap-2";
+                resultBox.innerHTML = `<i class="fa-solid fa-circle-check text-green-600 text-sm"></i> SAFE TRANSFUSION: No immune agglutination detected.`;
+            } else {
+                resultBox.className = "p-2 text-center rounded text-xs font-bold border bg-red-50 border-red-300 text-red-800 flex items-center justify-center gap-2";
+                resultBox.innerHTML = `<i class="fa-solid fa-triangle-exclamation text-red-600 text-sm animate-bounce"></i> REJECTION RISK: Anti-bodies will cause deadly Agglutination!`;
+            }
+        }
+
+        // Toggle Single View vs Show All
+        function toggleViewMode() {
+            isAllQuestionsView = !isAllQuestionsView;
+            document.getElementById("viewModeText").textContent = isAllQuestionsView ? "Show Single Question" : "Show All Questions";
+            renderQuestionSheet();
+        }
+
+        // Render Questions based on view mode
+        function renderQuestionSheet() {
+            const container = document.getElementById("questionsContainer");
+            container.innerHTML = "";
+
+            if (isAllQuestionsView) {
+                // Render all 45 questions scrolling
+                questionsData.forEach((q, index) => {
+                    container.appendChild(createQuestionCard(q, index));
+                });
+                document.getElementById("prevBtn").disabled = true;
+                document.getElementById("nextBtn").disabled = true;
+                document.getElementById("pageIndicator").textContent = "Viewing All Questions";
+            } else {
+                // Render only current indexed question
+                const q = questionsData[currentQuestionIndex];
+                container.appendChild(createQuestionCard(q, currentQuestionIndex));
+                
+                document.getElementById("prevBtn").disabled = currentQuestionIndex === 0;
+                document.getElementById("nextBtn").disabled = currentQuestionIndex === questionsData.length - 1;
+                document.getElementById("pageIndicator").textContent = `Question ${currentQuestionIndex + 1} of 45`;
+            }
+        }
+
+        // Create HTML template for question card
+        function createQuestionCard(q, idx) {
+            const card = document.createElement("div");
+            card.className = "border border-gray-300 p-5 bg-[#faf9f4] rounded-sm relative shadow-sm";
+            
+            card.innerHTML = `
+                <div class="flex justify-between items-center border-b pb-2 mb-3 text-xs text-gray-500 font-serif">
+                    <span class="font-bold text-crimson uppercase tracking-wide">${q.framework.section}</span>
+                    <span class="bg-gray-200 px-2 py-0.5 rounded text-[10px] font-mono">ID: #${q.id} | ${q.framework.ksa} (${q.framework.bloom})</span>
+                </div>
+
+                <!-- CAMBRIDGE READING COMPREHENSION PASSAGE BOX -->
+                <div class="bg-white border-l-4 border-crimson p-3 text-xs italic text-gray-700 leading-relaxed mb-4 rounded-r shadow-sm">
+                    <strong>Contextual Passage:</strong> <br>
+                    "${q.passage}"
+                </div>
+
+                <div class="text-sm font-bold text-gray-900 font-serif mb-4 leading-relaxed">
+                    <span class="text-crimson font-mono mr-1">${idx + 1}.</span> ${q.question}
+                </div>
+
+                <div class="space-y-2.5">
+                    ${q.options.map((opt, i) => {
+                        const checked = selectedAnswers[q.id] === i ? "checked" : "";
+                        return `
+                            <label class="flex items-start gap-3 p-2.5 rounded border border-gray-200 bg-white hover:bg-red-50/50 cursor-pointer transition text-xs font-serif text-gray-800">
+                                <input type="radio" name="q_${q.id}" value="${i}" ${checked} onchange="selectOption(${q.id}, ${i})" class="mt-0.5">
+                                <span><strong class="text-gray-500 mr-1">${String.fromCharCode(65 + i)})</strong> ${opt}</span>
+                            </label>
+                        `;
+                    }).join("")}
+                </div>
+            `;
+            return card;
+        }
+
+        // Handle answer selection
+        function selectOption(qId, optionIdx) {
+            selectedAnswers[qId] = optionIdx;
+            updateProgress();
+        }
+
+        // Update Progress Bar
+        function updateProgress() {
+            const total = questionsData.length;
+            const answered = Object.keys(selectedAnswers).length;
+            document.getElementById("answeredCount").textContent = answered;
+            
+            const pct = (answered / total) * 100;
+            document.getElementById("progressBar").style.width = `${pct}%`;
+        }
+
+        // Navigate step-by-step
+        function navigateQuestion(direction) {
+            currentQuestionIndex += direction;
+            if (currentQuestionIndex < 0) currentQuestionIndex = 0;
+            if (currentQuestionIndex >= questionsData.length) currentQuestionIndex = questionsData.length - 1;
+            renderQuestionSheet();
+            
+            // Scroll questions section smoothly back to top
+            document.getElementById("questionsSection").scrollTop = 0;
+        }
+
+        // Check for unanswered questions
+        function showUnansweredWarning() {
+            const unanswered = [];
+            questionsData.forEach((q, idx) => {
+                if (selectedAnswers[q.id] === undefined) {
+                    unanswered.push(idx + 1);
+                }
+            });
+
+            if (unanswered.length === 0) {
+                showCustomAlert("Submission Checklist", "Superb! You have provided answers for all 45 questions. You are fully ready to finalize submission.");
+            } else {
+                showCustomAlert("Unanswered Items Detected", `You have ${unanswered.length} unanswered questions remaining.\n\nQuestions: ${unanswered.join(", ")}\n\nPlease complete these sections before finalizing.`);
+            }
+        }
+
+        // Submit Exam & Run Framework Calculations
+        function submitExam(isTimeout = false) {
+            if (!isTimeout) {
+                const unansweredCount = questionsData.length - Object.keys(selectedAnswers).length;
+                if (unansweredCount > 0) {
+                    showCustomConfirm(
+                        "Incomplete Assessment",
+                        `Attention: You have ${unansweredCount} unanswered questions remaining. Are you sure you wish to submit the exam for academic grading?`,
+                        function() { performSubmission(); }
+                    );
+                } else {
+                    showCustomConfirm(
+                        "Final Submission",
+                        "Are you sure you want to finalize and submit your exam? This action cannot be undone.",
+                        function() { performSubmission(); }
+                    );
+                }
+            } else {
+                performSubmission();
+            }
+        }
+
+        function performSubmission() {
+            // Halt Timer
+            clearInterval(timerInterval);
+            document.getElementById("sessionStatus").innerHTML = `<span class="text-red-700 font-bold"><i class="fa-solid fa-lock mr-1"></i>Exam Submitted</span>`;
+
+            // Calculate Scoring Frameworks
+            let score = 0;
+            let kCorrect = 0, kTotal = 0;
+            let sCorrect = 0, sTotal = 0;
+            let aCorrect = 0, aTotal = 0;
+
+            let b12Correct = 0, b12Total = 0; // Remember/Understand
+            let b34Correct = 0, b34Total = 0; // Apply/Analyze
+            let b56Correct = 0, b56Total = 0; // Evaluate/Create
+
+            questionsData.forEach(q => {
+                const isCorrect = selectedAnswers[q.id] === q.correct;
+                if (isCorrect) score++;
+
+                // K-S-A framework mapping
+                if (q.framework.ksa === "Knowledge") {
+                    kTotal++;
+                    if (isCorrect) kCorrect++;
+                } else if (q.framework.ksa === "Skills") {
+                    sTotal++;
+                    if (isCorrect) sCorrect++;
+                } else if (q.framework.ksa === "Attitude") {
+                    aTotal++;
+                    if (isCorrect) aCorrect++;
+                }
+
+                // Bloom's levels mapping
+                if (q.framework.bloom === "Remembering" || q.framework.bloom === "Understanding") {
+                    b12Total++;
+                    if (isCorrect) b12Correct++;
+                } else if (q.framework.bloom === "Applying" || q.framework.bloom === "Analyzing") {
+                    b34Total++;
+                    if (isCorrect) b34Correct++;
+                } else if (q.framework.bloom === "Evaluating" || q.framework.bloom === "Creating") {
+                    b56Total++;
+                    if (isCorrect) b56Correct++;
+                }
+            });
+
+            // Percentages
+            const overallPct = Math.round((score / questionsData.length) * 100);
+            const kPct = kTotal > 0 ? Math.round((kCorrect / kTotal) * 100) : 0;
+            const sPct = sTotal > 0 ? Math.round((sCorrect / sTotal) * 100) : 0;
+            const aPct = aTotal > 0 ? Math.round((aCorrect / aTotal) * 100) : 0;
+
+            const b12Pct = b12Total > 0 ? Math.round((b12Correct / b12Total) * 100) : 0;
+            const b34Pct = b34Total > 0 ? Math.round((b34Correct / b34Total) * 100) : 0;
+            const b56Pct = b56Total > 0 ? Math.round((b56Correct / b56Total) * 100) : 0;
+
+            // FCE Grade
+            let grade = "F";
+            if (overallPct >= 90) grade = "A* (Distinction)";
+            else if (overallPct >= 80) grade = "A (Excellent)";
+            else if (overallPct >= 70) grade = "B (Very Good)";
+            else if (overallPct >= 60) grade = "C (Pass)";
+            else if (overallPct >= 50) grade = "D (Weak Pass)";
+
+            // Update DOM Report Modal Elements
+            document.getElementById("scoreValue").textContent = `${score} / ${questionsData.length}`;
+            document.getElementById("percentageValue").textContent = `(${overallPct}%)`;
+            document.getElementById("ksaClass").textContent = ksaClassificationText(kPct, sPct, aPct);
+            document.getElementById("bloomsMastery").textContent = bloomsMasteryText(b56Pct, b34Pct);
+            document.getElementById("fceGrade").textContent = grade;
+
+            // Progress Bars in Report
+            document.getElementById("kPercent").textContent = `${kPct}%`;
+            document.getElementById("kBar").style.width = `${kPct}%`;
+            document.getElementById("sPercent").textContent = `${sPct}%`;
+            document.getElementById("sBar").style.width = `${sPct}%`;
+            document.getElementById("aPercent").textContent = `${aPct}%`;
+            document.getElementById("aBar").style.width = `${aPct}%`;
+
+            document.getElementById("b12Percent").textContent = `${b12Pct}%`;
+            document.getElementById("b12Bar").style.width = `${b12Pct}%`;
+            document.getElementById("b34Percent").textContent = `${b34Pct}%`;
+            document.getElementById("b34Bar").style.width = `${b34Pct}%`;
+            document.getElementById("b56Percent").textContent = `${b56Pct}%`;
+            document.getElementById("b56Bar").style.width = `${b56Pct}%`;
+
+            // Strengths and Weaknesses Generator logic based on section performance
+            generateDiagnosticFeedback(kPct, sPct, aPct, b12Pct, b34Pct, b56Pct);
+
+            // Open Modal
+            const modal = document.getElementById("reportModal");
+            modal.classList.remove("hidden");
+            modal.classList.add("flex");
+        }
+
+        // Framework text classifications
+        function ksaClassificationText(k, s, a) {
+            if (k >= 80 && s >= 80 && a >= 80) return "Integrated Practitioner";
+            if (s > k && s > a) return "Skilled Analytical Analyst";
+            if (k > s && k > a) return "Theoretical Academician";
+            return "Progressive Learner";
+        }
+
+        function bloomsMasteryText(highLevel, midLevel) {
+            if (highLevel >= 75) return "Executive / Evaluative";
+            if (midLevel >= 75) return "Analytical / Practical";
+            return "Foundational Recall";
+        }
+
+        // Generate customized strengths/weaknesses list items
+        function generateDiagnosticFeedback(k, s, a, b12, b34, b56) {
+            const strengthsUl = document.getElementById("reportStrengths");
+            const weaknessesUl = document.getElementById("reportWeaknesses");
+            const improvementsUl = document.getElementById("reportImprovements");
+
+            strengthsUl.innerHTML = "";
+            weaknessesUl.innerHTML = "";
+            improvementsUl.innerHTML = "";
+
+            // Strengths
+            if (k >= 70) {
+                strengthsUl.innerHTML += `<li><strong>Conceptual Recall:</strong> Strong grasp of anatomical structures, blood constituents, and basic systemic routing pathways.</li>`;
+            } else {
+                weaknessesUl.innerHTML += `<li><strong>Biological Fundamentals:</strong> Difficulty recalling core terminology such as valve identities and blood volume proportions.</li>`;
+            }
+
+            if (s >= 70) {
+                strengthsUl.innerHTML += `<li><strong>Visual and Scenario Processing:</strong> Excellent capacity to analyze compatibility tables and diagnose clinical cases (e.g., infarctions/strokes).</li>`;
+            } else {
+                weaknessesUl.innerHTML += `<li><strong>Logical Integration:</strong> Struggled to interpret charts (e.g., arterial pressure dampening curves) or apply transfusion parameters.</li>`;
+            }
+
+            if (a >= 70) {
+                strengthsUl.innerHTML += `<li><strong>Socio-Ethical Application:</strong> Exceptional ability to evaluate complex biophysical variables and long-term adaptation dynamics under conditions like chronic hypertension.</li>`;
+            } else {
+                weaknessesUl.innerHTML += `<li><strong>Bio-Physical Projections:</strong> Weakness in evaluating system adjustments, such as sympathetic vasodilation, under heavy workload.</li>`;
+            }
+
+            // Bloom's levels feedback
+            if (b56 >= 70) {
+                strengthsUl.innerHTML += `<li><strong>Higher-Order Mastery:</strong> Capable of resolving complex evaluation-level scientific problems.</li>`;
+            } else {
+                weaknessesUl.innerHTML += `<li><strong>Synthesis Constraints:</strong> Difficulty resolving high-level synthetic case studies containing multi-organ variables.</li>`;
+                improvementsUl.innerHTML += `<li><strong>Study Evaluation Passages:</strong> Focus on peer-reviewed clinical summaries connecting hemodynamics to physical pathologies.</li>`;
+            }
+
+            // Generic improvements if blank
+            if (strengthsUl.children.length === 0) {
+                strengthsUl.innerHTML = `<li>Performance displays foundational potential. Focus on structured study of cardiovascular mechanics.</li>`;
+            }
+            if (weaknessesUl.children.length === 0) {
+                weaknessesUl.innerHTML = `<li>No critical thematic deficiencies detected. Strong, balanced response spectrum.</li>`;
+            }
+
+            // Standard Actionable Advancements
+            improvementsUl.innerHTML += `<li><strong>Interactive Modeling:</strong> Utilize systemic flow simulators to visualize why arterial pressure dampens across arterioles.</li>`;
+            improvementsUl.innerHTML += `<li><strong>Precision Drills:</strong> Practice FCE scientific reading passages to build technical vocabulary precision.</li>`;
+        }
+
+        function closeReportModal() {
+            const modal = document.getElementById("reportModal");
+            modal.classList.add("hidden");
+            modal.classList.remove("flex");
+        }
+
+        function downloadWordReport() {
+            const name = document.getElementById("candidateName").value || "[Candidate Name]";
+            const scoreText = document.getElementById("scoreValue").textContent;
+            const percentageText = document.getElementById("percentageValue").textContent;
+            const ksaText = document.getElementById("ksaClass").textContent;
+            const bloomsText = document.getElementById("bloomsMastery").textContent;
+            const fceText = document.getElementById("fceGrade").textContent;
+
+            // Fetch list elements for formatted printing
+            const strengths = Array.from(document.getElementById("reportStrengths").children).map(li => `<li>${li.innerHTML}</li>`).join("");
+            const weaknesses = Array.from(document.getElementById("reportWeaknesses").children).map(li => `<li>${li.innerHTML}</li>`).join("");
+            const improvements = Array.from(document.getElementById("reportImprovements").children).map(li => `<li>${li.innerHTML}</li>`).join("");
+
+            // Format standard HTML string styled directly for MS Word parser
+            const wordContent = `
+                <html xmlns:o='urn:schemas-microsoft-com:office:office' xmlns:w='urn:schemas-microsoft-com:office:word' xmlns='http://www.w3.org/TR/REC-html40'>
+                <head>
+                    <title>Academic Evaluation Report</title>
+                    <style>
+                        body {
+                            font-family: 'Times New Roman', serif;
+                            color: #111111;
+                            line-height: 1.5;
+                        }
+                        .header {
+                            border-bottom: 2px solid #800020;
+                            padding-bottom: 12px;
+                            margin-bottom: 20px;
+                        }
+                        .title {
+                            font-size: 24pt;
+                            font-weight: bold;
+                            color: #800020;
+                        }
+                        .section-title {
+                            font-size: 14pt;
+                            font-weight: bold;
+                            color: #800020;
+                            border-bottom: 1px dashed #cccccc;
+                            padding-bottom: 4px;
+                            margin-top: 20px;
+                        }
+                        .metric-table {
+                            width: 100%;
+                            border-collapse: collapse;
+                            margin-bottom: 20px;
+                        }
+                        .metric-table th, .metric-table td {
+                            border: 1px solid #dddddd;
+                            padding: 8px;
+                            text-align: left;
+                        }
+                        .metric-table th {
+                            background-color: #f5f5f5;
+                        }
+                        ul {
+                            margin-top: 5px;
+                            margin-bottom: 15px;
+                        }
+                    </style>
+                </head>
+                <body>
+                    <div class="header">
+                        <span style="font-size: 10pt; text-transform: uppercase; letter-spacing: 1px; color: #555555;">International Science Assessment Consortium (ISAC)</span>
+                        <div class="title">CIRCULATORY SYSTEM GRADED PORTFOLIO</div>
+                        <p style="font-style: italic; font-size: 11pt; color: #666666;">Level 2 | Advanced Systemic Hemodynamics Diagnostic Portfolio</p>
+                    </div>
+
+                    <table class="metric-table">
+                        <tr>
+                            <th>Candidate Name</th>
+                            <td><strong>${name}</strong></td>
+                        </tr>
+                        <tr>
+                            <th>Center Reference</th>
+                            <td>KH-4920-FCE</td>
+                        </tr>
+                        <tr>
+                            <th>Final Score</th>
+                            <td><strong>${scoreText} (${percentageText})</strong></td>
+                        </tr>
+                        <tr>
+                            <th>Cambridge FCE Grade equivalent</th>
+                            <td><strong>${fceText}</strong></td>
+                        </tr>
+                        <tr>
+                            <th>K-S-A Classification</th>
+                            <td>${ksaText}</td>
+                        </tr>
+                        <tr>
+                            <th>Bloom's Mastery Level</th>
+                            <td>${bloomsText}</td>
+                        </tr>
+                    </table>
+
+                    <div class="section-title">Diagnostic Breakdown</div>
+                    
+                    <h3>Primary Analytical Strengths</h3>
+                    <ul>${strengths}</ul>
+
+                    <h3>Primary Cognitive Weaknesses</h3>
+                    <ul>${weaknesses}</ul>
+
+                    <h3>Actionable Advancements for Classroom / PBL Practice</h3>
+                    <ul>${improvements}</ul>
+
+                    <hr style="border: 0; border-top: 1px solid #cccccc; margin-top: 30px;">
+                    <p style="font-size: 9pt; text-align: center; color: #888888;">
+                        Diagnostic Report auto-generated under active ISAC compliance protocols (Referencing Circulatory_Atlas.pdf), 2026.
+                    </p>
+                </body>
+                </html>
+            `;
+
+            // Standard Blob compilation for .doc MS Word parsing
+            const blob = new Blob(['\ufeff' + wordContent], {
+                type: 'application/msword'
+            });
+
+            // Create temporary virtual link download
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement("a");
+            a.href = url;
+            a.download = `Circulatory_Grading_Report_${name.replace(/\s+/g, '_')}.doc`;
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+        }
+    </script>
+</body>
+</html>
